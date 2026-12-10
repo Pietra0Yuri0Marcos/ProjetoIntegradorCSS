@@ -4,7 +4,7 @@
 Este projeto é um portfólio pessoal desenvolvido com HTML e CSS. Nele eu fiz duas páginas: uma página inicial, que apresenta o site, e uma página de portfólio, que contém as minhas informações pessoais, estudos, projetos, interesses e contatos.
 
 **Link pro projeto no Netlify:**
-https://gregarious-swan-937441.netlify.app/
+https://projetopietracss.netlify.app/
 
 ## Arquivos
 
