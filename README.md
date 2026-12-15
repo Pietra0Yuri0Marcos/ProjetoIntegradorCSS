@@ -7,9 +7,9 @@ Este projeto é um portfólio pessoal desenvolvido com HTML e CSS. Nele eu fiz d
 https://projetopietracss.netlify.app/
 
 ## Planejamento
-inicialmente eu tinha planejado que meu site fosse mais formal, com cores pasteis e tons acinzentados de vermelho.
+Inicialmente eu tinha planejado que meu site fosse mais formal, com cores pasteis e tons acinzentados de vermelho.
 
-Pórem eu não achava que o site estava combinando comigo. Fui testando outras cores e acabei com a paleta de cores atuais pois eu me ver em um lado mais artístico, então escolhi uma paleta de cores que representasse isso.
+Pórem eu não achava que o site estava combinando comigo. Eu fui testando outras cores e acabei com a paleta de cores atual pois eu me vejo em um lado mais artístico, então escolhi uma paleta de cores que representasse isso.
 
 ## Arquivos
 
